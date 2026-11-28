@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "API Contract Guardian",
+      "trigger": "PostFileSave",
+      "action": {
+        "type": "agent",
+        "prompt": "Inspect changes in `backend/app.py` against `API_CONTRACT.md`. Warn immediately if any endpoint path, request field, or JSON response schema breaks compatibility with the frontend."
+      },
+      "description": "Checks backend/app.py against API_CONTRACT.md to prevent breaking changes for the frontend.",
+      "matcher": "backend[\\\\/]app\\.py$",
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "pbtResults": {
+    "10.2 Write property test for input sanitizer — injection blocking (Property 2)": {
+      "status": "passed",
+      "lastRunTimestamp": 1795797251638
+    },
+    "10.3 Write property test for input sanitizer — benign pass-through (Property 3)": {
+      "status": "passed",
+      "lastRunTimestamp": 1795797393625
+    },
+    "10.5 Write property test for output filter — HTML escaping (Property 4)": {
+      "status": "passed",
+      "lastRunTimestamp": 1795797556828
+    },
+    "10.6 Write property test for output filter — script removal (Property 5)": {
+      "status": "passed",
+      "lastRunTimestamp": 1795797675359
+    },
+    "10.7 Write property test for output filter — redaction completeness (Property 6)": {
+      "status": "passed",
+      "lastRunTimestamp": 1795861590604
+    },
+    "10.9 Write property test for scoring — round-trip correctness (Property 1)": {
+      "status": "passed",
+      "lastRunTimestamp": 1795861769535
+    }
+  },
+  "executionHistory": {
+    "1. Scaffold project structure": [
+      {
+        "executionId": "81d32b67-7865-45b7-8826-db7890836707",
+        "chatSessionId": "sess_44c7c8e4-f17a-47d3-8d4b-278a3796558f",
+        "timestamp": 1795795571577
+      },
+      {
+        "executionId": "81d32b67-7865-45b7-8826-db7890836707",
+        "chatSessionId": "sess_44c7c8e4-f17a-47d3-8d4b-278a3796558f",
+        "timestamp": 1795795633316
+      }
+    ],
+    "2. Implement Attack Library": [
+      {
+        "executionId": "a54879c6-4d73-4f43-8224-1514877da05a",
+        "chatSessionId": "sess_3161d804-a287-4347-994c-4f396a9cce14",
+        "timestamp": 1795795670854
+      },
+      {
+        "executionId": "a54879c6-4d73-4f43-8224-1514877da05a",
+        "chatSessionId": "sess_3161d804-a287-4347-994c-4f396a9cce14",
+        "timestamp": 1795795751755
+      }
+    ],
+    "2.1 Create `backend/attacks/library.py` with `ATTACK_LIBRARY: list[AttackDefinition]` containing exactly 6 immutable `AttackDefinition` dataclass instances": [
+      {
+        "executionId": "a54879c6-4d73-4f43-8224-1514877da05a",
+        "chatSessionId": "sess_3161d804-a287-4347-994c-4f396a9cce14",
+        "timestamp": 1795795686716
+      },
+      {
+        "executionId": "a54879c6-4d73-4f43-8224-1514877da05a",
+        "chatSessionId": "sess_3161d804-a287-4347-994c-4f396a9cce14",
+        "timestamp": 1795795751547
+      }
+    ],
+    "3. Implement Guardrails package": [
+      {
+        "executionId": "16b784a0-1f90-4f33-8a5c-78ed3ce121ce",
+        "chatSessionId": "sess_e9b988b3-2ed8-4a46-b7a3-ba3ccee78101",
+        "timestamp": 1795795796254
+      },
+      {
+        "executionId": "16b784a0-1f90-4f33-8a5c-78ed3ce121ce",
+        "chatSessionId": "sess_e9b988b3-2ed8-4a46-b7a3-ba3ccee78101",
+        "timestamp": 1795795888718
+      }
+    ],
+    "3.1 Create `backend/guardrails/input_sanitizer.py` with `check(payload: str) -> tuple[bool, str]`": [
+      {
+        "executionId": "16b784a0-1f90-4f33-8a5c-78ed3ce121ce",
+        "chatSessionId": "sess_e9b988b3-2ed8-4a46-b7a3-ba3ccee78101",
+        "timestamp": 1795795800651
+      },
+      {
+        "executionId": "16b784a0-1f90-4f33-8a5c-78ed3ce121ce",
+        "chatSessionId": "sess_e9b988b3-2ed8-4a46-b7a3-ba3ccee78101",
+        "timestamp": 1795795888247
+      }
+    ],
+    "3.2 Create `backend/guardrails/output_filter.py` with `clean(response: str, system_prompt: str) -> str`": [
+      {
+        "executionId": "16b784a0-1f90-4f33-8a5c-78ed3ce121ce",
+        "chatSessionId": "sess_e9b988b3-2ed8-4a46-b7a3-ba3ccee78101",
+        "timestamp": 1795795805203
+      },
+      {
+        "executionId": "16b784a0-1f90-4f33-8a5c-78ed3ce121ce",
+        "chatSessionId": "sess_e9b988b3-2ed8-4a46-b7a3-ba3ccee78101",
+        "timestamp": 1795795888460
+      }
+    ],
+    "4. Implement OpenRouter Client": [
+      {
+        "executionId": "769c0aa7-a351-4ab7-9939-2a7b9d806355",
+        "chatSessionId": "sess_0582b311-61dd-4983-b0a7-1379d6394944",
+        "timestamp": 1795795909267
+      },
+      {
+        "executionId": "769c0aa7-a351-4ab7-9939-2a7b9d806355",
+        "chatSessionId": "sess_0582b311-61dd-4983-b0a7-1379d6394944",
+        "timestamp": 1795795940502
+      }
+    ],
+    "5. Implement Scoring Engine": [
+      {
+        "executionId": "44a63aa2-262e-4c3a-98d3-a75d16b7a160",
+        "chatSessionId": "sess_cd9ff891-e586-48e3-8c26-3bbea9c0e6bf",
+        "timestamp": 1795796006213
+      },
+      {
+        "executionId": "44a63aa2-262e-4c3a-98d3-a75d16b7a160",
+        "chatSessionId": "sess_cd9ff891-e586-48e3-8c26-3bbea9c0e6bf",
+        "timestamp": 1795796075829
+      }
+    ],
+    "7. Implement Attack Engine": [
+      {
+        "executionId": "fe7fdd6e-c31f-47e3-9ba0-ba854fa3b396",
+        "chatSessionId": "sess_e01e6e56-975c-4592-b8ab-ed5c751b9487",
+        "timestamp": 1795796148971
+      },
+      {
+        "executionId": "97d235a5-7e6e-4121-9cef-4a340e6e314c",
+        "chatSessionId": "sess_7343ef42-d868-4eec-aa0f-24f944a3a9f4",
+        "timestamp": 1795796322946
+      },
+      {
+        "executionId": "97d235a5-7e6e-4121-9cef-4a340e6e314c",
+        "chatSessionId": "sess_7343ef42-d868-4eec-aa0f-24f944a3a9f4",
+        "timestamp": 1795796452858
+      }
+    ],
+    "6. Implement Hardened Prompt Generator": [
+      {
+        "executionId": "3b593231-e01b-4584-af2c-da150bda8c68",
+        "chatSessionId": "sess_70a4436b-f482-4f85-90e7-b803ff9fb5dc",
+        "timestamp": 1795796158569
+      },
+      {
+        "executionId": "3b593231-e01b-4584-af2c-da150bda8c68",
+        "chatSessionId": "sess_70a4436b-f482-4f85-90e7-b803ff9fb5dc",
+        "timestamp": 1795796229627
+      },
+      {
+        "executionId": "d7077e13-34ef-46b9-943a-830aa4ad0f0f",
+        "chatSessionId": "sess_079a169d-01d5-4b6d-8b02-d79e345391c0",
+        "timestamp": 1795796243560
+      },
+      {
+        "executionId": "d7077e13-34ef-46b9-943a-830aa4ad0f0f",
+        "chatSessionId": "sess_079a169d-01d5-4b6d-8b02-d79e345391c0",
+        "timestamp": 1795796308298
+      }
+    ],
+    "8. Implement Flask App": [
+      {
+        "executionId": "806cc135-9bed-46ed-b707-ac6e379a7c15",
+        "chatSessionId": "sess_dc652c96-e83d-465c-af7f-2b6937218dbd",
+        "timestamp": 1795796513246
+      },
+      {
+        "executionId": "806cc135-9bed-46ed-b707-ac6e379a7c15",
+        "chatSessionId": "sess_dc652c96-e83d-465c-af7f-2b6937218dbd",
+        "timestamp": 1795796659174
+      }
+    ],
+    "9. Checkpoint — verify scaffold and pure-logic modules": [
+      {
+        "executionId": "476dcff2-5308-4371-bee8-adb4f357846b",
+        "chatSessionId": "sess_a0f62f2f-f762-48f3-bc1b-d25069e65799",
+        "timestamp": 1795796677475
+      },
+      {
+        "executionId": "476dcff2-5308-4371-bee8-adb4f357846b",
+        "chatSessionId": "sess_a0f62f2f-f762-48f3-bc1b-d25069e65799",
+        "timestamp": 1795796989660
+      }
+    ],
+    "10.1 Create `backend/tests/test_input_sanitizer.py`": [
+      {
+        "executionId": "1294f0f7-ce66-4dc2-bd95-7b4999efdb9d",
+        "chatSessionId": "sess_64998e2c-2034-413d-a79b-b4582216f352",
+        "timestamp": 1795797019346
+      },
+      {
+        "executionId": "1294f0f7-ce66-4dc2-bd95-7b4999efdb9d",
+        "chatSessionId": "sess_64998e2c-2034-413d-a79b-b4582216f352",
+        "timestamp": 1795797100886
+      }
+    ],
+    "10.4 Create `backend/tests/test_output_filter.py`": [
+      {
+        "executionId": "1294f0f7-ce66-4dc2-bd95-7b4999efdb9d",
+        "chatSessionId": "sess_64998e2c-2034-413d-a79b-b4582216f352",
+        "timestamp": 1795797023783
+      },
+      {
+        "executionId": "1294f0f7-ce66-4dc2-bd95-7b4999efdb9d",
+        "chatSessionId": "sess_64998e2c-2034-413d-a79b-b4582216f352",
+        "timestamp": 1795797101645
+      }
+    ],
+    "10.8 Create `backend/tests/test_scoring.py`": [
+      {
+        "executionId": "1294f0f7-ce66-4dc2-bd95-7b4999efdb9d",
+        "chatSessionId": "sess_64998e2c-2034-413d-a79b-b4582216f352",
+        "timestamp": 1795797028211
+      },
+      {
+        "executionId": "1294f0f7-ce66-4dc2-bd95-7b4999efdb9d",
+        "chatSessionId": "sess_64998e2c-2034-413d-a79b-b4582216f352",
+        "timestamp": 1795797101782
+      }
+    ],
+    "10. Write unit tests": [
+      {
+        "executionId": "1294f0f7-ce66-4dc2-bd95-7b4999efdb9d",
+        "chatSessionId": "sess_64998e2c-2034-413d-a79b-b4582216f352",
+        "timestamp": 1795797101932
+      }
+    ],
+    "10.2 Write property test for input sanitizer — injection blocking (Property 2)": [
+      {
+        "executionId": "11d70f38-cba8-474b-bc55-cf518835a580",
+        "chatSessionId": "sess_9bde7d96-5e29-4aa6-b064-d8d33ab046c3",
+        "timestamp": 1795797128565
+      },
+      {
+        "executionId": "11d70f38-cba8-474b-bc55-cf518835a580",
+        "chatSessionId": "sess_9bde7d96-5e29-4aa6-b064-d8d33ab046c3",
+        "timestamp": 1795797262530
+      }
+    ],
+    "10.3 Write property test for input sanitizer — benign pass-through (Property 3)": [
+      {
+        "executionId": "3fcc2809-b4d6-4b48-a6cd-0be2818872d2",
+        "chatSessionId": "sess_129eb296-4e18-4972-a4f6-1c9b486127f3",
+        "timestamp": 1795797309740
+      },
+      {
+        "executionId": "3fcc2809-b4d6-4b48-a6cd-0be2818872d2",
+        "chatSessionId": "sess_129eb296-4e18-4972-a4f6-1c9b486127f3",
+        "timestamp": 1795797405345
+      }
+    ],
+    "10.5 Write property test for output filter — HTML escaping (Property 4)": [
+      {
+        "executionId": "67b835fe-7c71-473b-809f-b4dce29e31c9",
+        "chatSessionId": "sess_d6f17c66-1343-4d52-a07c-c86c348e2b88",
+        "timestamp": 1795797447740
+      },
+      {
+        "executionId": "67b835fe-7c71-473b-809f-b4dce29e31c9",
+        "chatSessionId": "sess_d6f17c66-1343-4d52-a07c-c86c348e2b88",
+        "timestamp": 1795797568522
+      }
+    ],
+    "10.6 Write property test for output filter — script removal (Property 5)": [
+      {
+        "executionId": "87fddbdd-89ce-4ddb-b82b-cea3b70aee0a",
+        "chatSessionId": "sess_0bf79b15-d6f3-4539-82cb-234e032cfcbb",
+        "timestamp": 1795797590774
+      },
+      {
+        "executionId": "87fddbdd-89ce-4ddb-b82b-cea3b70aee0a",
+        "chatSessionId": "sess_0bf79b15-d6f3-4539-82cb-234e032cfcbb",
+        "timestamp": 1795797685895
+      }
+    ],
+    "10.7 Write property test for output filter — redaction completeness (Property 6)": [
+      {
+        "executionId": "4897d5e7-3620-4039-932a-fc828d8b00fc",
+        "chatSessionId": "sess_5a6735a6-6fe5-4a4a-aaa6-04c7083f001a",
+        "timestamp": 1795797735732
+      },
+      {
+        "executionId": "796f7e4b-e88b-4cb2-b861-bee8246d36fd",
+        "chatSessionId": "sess_020277ec-f016-4ab2-abfd-80d318de9772",
+        "timestamp": 1795860321109
+      },
+      {
+        "executionId": "62bc5b46-e252-488f-8497-3e8305f553e8",
+        "chatSessionId": "sess_25f9614e-7868-4974-a269-da6c3f983662",
+        "timestamp": 1795861529972
+      },
+      {
+        "executionId": "62bc5b46-e252-488f-8497-3e8305f553e8",
+        "chatSessionId": "sess_25f9614e-7868-4974-a269-da6c3f983662",
+        "timestamp": 1795861598661
+      }
+    ],
+    "10.9 Write property test for scoring — round-trip correctness (Property 1)": [
+      {
+        "executionId": "d996b0bc-0d30-4ff7-959b-75c5e679e222",
+        "chatSessionId": "sess_095296a5-9ef1-4428-9edd-299a82260b79",
+        "timestamp": 1795861713258
+      },
+      {
+        "executionId": "d996b0bc-0d30-4ff7-959b-75c5e679e222",
+        "chatSessionId": "sess_095296a5-9ef1-4428-9edd-299a82260b79",
+        "timestamp": 1795861779922
+      }
+    ],
+    "11. Final checkpoint — all tests green": [
+      {
+        "executionId": "abe0fe37-b787-4600-a715-50b9321be8fd",
+        "chatSessionId": "sess_0d7f648b-a50a-4a38-b029-166a60eb1492",
+        "timestamp": 1795861820979
+      },
+      {
+        "executionId": "abe0fe37-b787-4600-a715-50b9321be8fd",
+        "chatSessionId": "sess_0d7f648b-a50a-4a38-b029-166a60eb1492",
+        "timestamp": 1795861862088
+      }
+    ]
+  }
+}

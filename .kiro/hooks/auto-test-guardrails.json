@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Auto-Test Guardrails",
+      "trigger": "PostFileSave",
+      "action": {
+        "type": "command",
+        "command": "cd backend && venv\\Scripts\\pytest -q"
+      },
+      "description": "Automatically runs the backend pytest suite whenever a Python file in backend/ is saved.",
+      "matcher": "backend[\\\\/].*\\.py$",
+      "enabled": true
+    }
+  ]
+}

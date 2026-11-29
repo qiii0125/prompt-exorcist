@@ -1,0 +1,571 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Install test dependencies and configure Vitest": [
+      {
+        "executionId": "53dfb652-1cab-40b5-940c-8803c806e98e",
+        "chatSessionId": "sess_e91315ea-375a-4e87-ac41-76b76b880785",
+        "timestamp": 1795799368270
+      },
+      {
+        "executionId": "53dfb652-1cab-40b5-940c-8803c806e98e",
+        "chatSessionId": "sess_e91315ea-375a-4e87-ac41-76b76b880785",
+        "timestamp": 1795799846496
+      }
+    ],
+    "2. Write property tests for Navbar": [
+      {
+        "executionId": "21459a2f-c211-4278-b236-11d4ea7d87bc",
+        "chatSessionId": "sess_aeaffc55-d94c-4fed-8235-15727e8772d5",
+        "timestamp": 1795866295868
+      },
+      {
+        "executionId": "21459a2f-c211-4278-b236-11d4ea7d87bc",
+        "chatSessionId": "sess_aeaffc55-d94c-4fed-8235-15727e8772d5",
+        "timestamp": 1795866446506
+      }
+    ],
+    "2.1 Implement Property 1 — status badge label and colour correctness": [
+      {
+        "executionId": "21459a2f-c211-4278-b236-11d4ea7d87bc",
+        "chatSessionId": "sess_aeaffc55-d94c-4fed-8235-15727e8772d5",
+        "timestamp": 1795866306447
+      },
+      {
+        "executionId": "21459a2f-c211-4278-b236-11d4ea7d87bc",
+        "chatSessionId": "sess_aeaffc55-d94c-4fed-8235-15727e8772d5",
+        "timestamp": 1795866446382
+      }
+    ],
+    "3. Write property tests for LeftPanel": [
+      {
+        "executionId": "07e148e8-e688-440e-8d82-961394c62131",
+        "chatSessionId": "sess_fae412b5-54b8-4453-ba02-dce9fba86e3e",
+        "timestamp": 1795866468256
+      },
+      {
+        "executionId": "07e148e8-e688-440e-8d82-961394c62131",
+        "chatSessionId": "sess_fae412b5-54b8-4453-ba02-dce9fba86e3e",
+        "timestamp": 1795867123507
+      }
+    ],
+    "2.2 Write unit test — no badge when report is null": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872419133
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872425072
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872774509
+      }
+    ],
+    "2.3 Write unit test — guardrails toggle defaults to OFF": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872419237
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872428426
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872777862
+      }
+    ],
+    "3.1 Implement Property 3 — preset buttons match list": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872419355
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872781174
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795873230497
+      }
+    ],
+    "3.2 Implement Property 4 — preset click populates textarea": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872419441
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872784745
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795873234139
+      }
+    ],
+    "3.3 Implement Property 5 — system prompt state round-trip": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872419523
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872788082
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795873238620
+      }
+    ],
+    "3.4 Write unit test — fetchPresets error shows inline error": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872419590
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872791347
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795873242334
+      }
+    ],
+    "3.5 Write unit test — run button shows spinner while loading": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872419668
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872794553
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795873246131
+      }
+    ],
+    "3.6 Write unit test — run button re-enables and shows error on rejection": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872419746
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872800251
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795873250049
+      }
+    ],
+    "4. Checkpoint — Ensure all LeftPanel and Navbar tests pass": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872419824
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795873254200
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795873295717
+      }
+    ],
+    "5.1 Implement Property 6 — security score gauge width": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872419889
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795873299502
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874002281
+      }
+    ],
+    "5.2 Implement Property 7 — fraction metric correctness": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872419980
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795873303473
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874006064
+      }
+    ],
+    "5.3 Implement Property 8 — hardened prompt display and apply round-trip": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872420058
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795873308127
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874010806
+      }
+    ],
+    "5.4 Write unit test — skeleton shown when report is null": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872420139
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795873312459
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874014458
+      }
+    ],
+    "6.1 Implement Property 10 — staggered animation delay": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872420214
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874018622
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874565775
+      }
+    ],
+    "6.2 Implement Property 11 — AttackCard renders all required fields": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872420287
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874022460
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874570665
+      }
+    ],
+    "6.3 Implement Property 12 — severity badge colour mapping": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872420367
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874026243
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874574879
+      }
+    ],
+    "6.4 Implement Property 13 — blocked/breached tag colour mapping": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872420440
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874030675
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874579789
+      }
+    ],
+    "6.5 Implement Property 14 — LLM response XSS safety": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872420532
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874035160
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874583434
+      }
+    ],
+    "7. Checkpoint — Ensure all AttackCard tests pass": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872420607
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874587295
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874929956
+      }
+    ],
+    "8.1 Implement Property 9 — attack card count matches results": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872420682
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874933785
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940467502
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940473077
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940544024
+      }
+    ],
+    "8.2 Implement Property 15 — Markdown export completeness": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872420757
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874937282
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940468540
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940477002
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940547727
+      }
+    ],
+    "8.3 Write unit test — empty state shown when report is null": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872420838
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874941026
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940468752
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940481346
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940552363
+      }
+    ],
+    "8.4 Write unit test — export button present when report is non-null": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872420907
+      },
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874944562
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940468859
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940489650
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940556844
+      }
+    ],
+    "9. Write property test for App — guardrails toggle wiring (Property 2)": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872420990
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940468957
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940561620
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940988569
+      }
+    ],
+    "10. Write snapshot tests for dark cyber aesthetic": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872421067
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940469056
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940566828
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940993296
+      }
+    ],
+    "11. Final checkpoint — Full test suite passes": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795872421145
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940469177
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940997761
+      },
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795941451328
+      }
+    ],
+    "5. Write property tests for RightTopPanel": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874014528
+      }
+    ],
+    "6. Write property tests for AttackCard": [
+      {
+        "executionId": "716dc96d-0cde-4ad9-81fb-30aa06a3eb02",
+        "chatSessionId": "sess_39e24afe-34e0-4a02-90ff-c6dbf0b461fe",
+        "timestamp": 1795874583531
+      }
+    ],
+    "8. Write property tests for AttackFeed": [
+      {
+        "executionId": "05f2ca77-6f65-4b83-9e2f-6c6bf6cb55f0",
+        "chatSessionId": "sess_d6c184ae-1f11-428e-ac4d-4d794b746f7e",
+        "timestamp": 1795940556931
+      }
+    ]
+  }
+}

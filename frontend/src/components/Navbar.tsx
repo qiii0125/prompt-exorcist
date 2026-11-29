@@ -41,7 +41,7 @@ export function Navbar({ report, guardrailsEnabled, onGuardrailsToggle }: Navbar
       {/* Brand */}
       <div className="flex items-center gap-2 mr-auto">
         <span className="text-lg font-bold tracking-widest text-emerald-400 uppercase font-mono drop-shadow-[0_0_6px_rgba(52,211,153,0.6)]">
-          ⚡ PromptExorcist
+          PromptExorcist
         </span>
       </div>
 

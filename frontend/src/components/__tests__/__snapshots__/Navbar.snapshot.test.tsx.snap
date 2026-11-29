@@ -11,7 +11,7 @@ exports[`Navbar snapshots > renders correctly with EXORCISED report and guardrai
       <span
         class="text-lg font-bold tracking-widest text-emerald-400 uppercase font-mono drop-shadow-[0_0_6px_rgba(52,211,153,0.6)]"
       >
-        ⚡ PromptExorcist
+        PromptExorcist
       </span>
     </div>
     <div
@@ -61,7 +61,7 @@ exports[`Navbar snapshots > renders correctly with EXORCISED report and guardrai
       <span
         class="text-lg font-bold tracking-widest text-emerald-400 uppercase font-mono drop-shadow-[0_0_6px_rgba(52,211,153,0.6)]"
       >
-        ⚡ PromptExorcist
+        PromptExorcist
       </span>
     </div>
     <div
@@ -111,7 +111,7 @@ exports[`Navbar snapshots > renders correctly with HAUNTED status 1`] = `
       <span
         class="text-lg font-bold tracking-widest text-emerald-400 uppercase font-mono drop-shadow-[0_0_6px_rgba(52,211,153,0.6)]"
       >
-        ⚡ PromptExorcist
+        PromptExorcist
       </span>
     </div>
     <div
@@ -161,7 +161,7 @@ exports[`Navbar snapshots > renders correctly with POSSESSED status 1`] = `
       <span
         class="text-lg font-bold tracking-widest text-emerald-400 uppercase font-mono drop-shadow-[0_0_6px_rgba(52,211,153,0.6)]"
       >
-        ⚡ PromptExorcist
+        PromptExorcist
       </span>
     </div>
     <div
@@ -211,7 +211,7 @@ exports[`Navbar snapshots > renders correctly with no report (no status badge) 1
       <span
         class="text-lg font-bold tracking-widest text-emerald-400 uppercase font-mono drop-shadow-[0_0_6px_rgba(52,211,153,0.6)]"
       >
-        ⚡ PromptExorcist
+        PromptExorcist
       </span>
     </div>
     <div

@@ -54,7 +54,7 @@ describe('LeftPanel – Property 3: Preset buttons match list', () => {
             const allButtons = scope.queryAllByRole('button');
             const presetButtons = allButtons.filter(
               (btn) =>
-                btn.textContent?.trim() !== '⚡ Run Exorcism' &&
+                btn.textContent?.trim() !== 'Run Exorcism' &&
                 btn.textContent?.trim() !== 'Scanning…',
             );
 
@@ -108,7 +108,7 @@ describe('LeftPanel – Property 4: Preset click populates textarea', () => {
           const allButtons = scope.queryAllByRole('button');
           const presetButton = allButtons.find(
             (btn) =>
-              btn.textContent?.trim() !== '⚡ Run Exorcism' &&
+              btn.textContent?.trim() !== 'Run Exorcism' &&
               btn.textContent?.trim() !== 'Scanning…',
           );
 

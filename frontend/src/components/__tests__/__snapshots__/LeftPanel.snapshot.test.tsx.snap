@@ -56,7 +56,7 @@ exports[`LeftPanel snapshots > renders correctly in idle state with presets load
         class="w-full py-3 rounded border font-bold font-mono text-sm uppercase tracking-widest transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 bg-emerald-500/15 border-emerald-500/60 text-emerald-300 hover:bg-emerald-500/25 hover:border-emerald-400 hover:shadow-[0_0_14px_rgba(16,185,129,0.4)] active:scale-[0.99]"
         type="button"
       >
-        ⚡ Run Exorcism
+        Run Exorcism
       </button>
     </section>
   </aside>
@@ -218,7 +218,7 @@ exports[`LeftPanel snapshots > renders correctly with a run error message 1`] = 
         class="w-full py-3 rounded border font-bold font-mono text-sm uppercase tracking-widest transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 bg-emerald-500/15 border-emerald-500/60 text-emerald-300 hover:bg-emerald-500/25 hover:border-emerald-400 hover:shadow-[0_0_14px_rgba(16,185,129,0.4)] active:scale-[0.99]"
         type="button"
       >
-        ⚡ Run Exorcism
+        Run Exorcism
       </button>
     </section>
   </aside>
@@ -283,7 +283,7 @@ exports[`LeftPanel snapshots > renders correctly with a system prompt value 1`] 
         class="w-full py-3 rounded border font-bold font-mono text-sm uppercase tracking-widest transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 bg-emerald-500/15 border-emerald-500/60 text-emerald-300 hover:bg-emerald-500/25 hover:border-emerald-400 hover:shadow-[0_0_14px_rgba(16,185,129,0.4)] active:scale-[0.99]"
         type="button"
       >
-        ⚡ Run Exorcism
+        Run Exorcism
       </button>
     </section>
   </aside>

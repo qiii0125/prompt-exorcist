@@ -50,7 +50,7 @@ describe('Property 2: Guardrails toggle wiring', () => {
         }
 
         // Click "Run Exorcism"
-        const runButton = screen.getByText('⚡ Run Exorcism');
+        const runButton = screen.getByRole('button', { name: /run exorcism/i });
         fireEvent.click(runButton);
 
         // Wait for runExorcism to have been called

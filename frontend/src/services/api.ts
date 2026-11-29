@@ -5,7 +5,7 @@ import {
   MOCK_REPORT_UNPROTECTED,
 } from '../data/mockData';
 
-const USE_MOCK = true;
+const USE_MOCK = false;
 const API_BASE_URL = 'http://localhost:5000';
 
 export async function fetchPresets(): Promise<PresetItem[]> {

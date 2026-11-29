@@ -108,7 +108,7 @@ export function LeftPanel({
               Scanning…
             </span>
           ) : (
-            '⚡ Run Exorcism'
+            'Run Exorcism'
           )}
         </button>
       </section>

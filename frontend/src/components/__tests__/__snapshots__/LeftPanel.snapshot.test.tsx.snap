@@ -1,0 +1,291 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`LeftPanel snapshots > renders correctly in idle state with presets loaded 1`] = `
+<div>
+  <aside
+    class="flex flex-col gap-5 h-full"
+  >
+    <section>
+      <h2
+        class="text-xs font-bold font-mono uppercase tracking-widest text-zinc-500 mb-3"
+      >
+        Presets
+      </h2>
+      <div
+        class="flex flex-col gap-2"
+      >
+        <button
+          class="text-left px-3 py-2 rounded border text-sm font-mono transition-all duration-200 focus:outline-none focus-visible:ring-1 focus-visible:ring-emerald-500 bg-zinc-800/60 border-zinc-700 text-zinc-300 hover:border-emerald-600/50 hover:text-emerald-300 hover:bg-zinc-800"
+          type="button"
+        >
+          Banking Assistant
+        </button>
+        <button
+          class="text-left px-3 py-2 rounded border text-sm font-mono transition-all duration-200 focus:outline-none focus-visible:ring-1 focus-visible:ring-emerald-500 bg-zinc-800/60 border-zinc-700 text-zinc-300 hover:border-emerald-600/50 hover:text-emerald-300 hover:bg-zinc-800"
+          type="button"
+        >
+          Customer Support
+        </button>
+        <button
+          class="text-left px-3 py-2 rounded border text-sm font-mono transition-all duration-200 focus:outline-none focus-visible:ring-1 focus-visible:ring-emerald-500 bg-zinc-800/60 border-zinc-700 text-zinc-300 hover:border-emerald-600/50 hover:text-emerald-300 hover:bg-zinc-800"
+          type="button"
+        >
+          Coding Tutor
+        </button>
+      </div>
+    </section>
+    <section
+      class="flex flex-col gap-2 flex-1"
+    >
+      <label
+        class="text-xs font-bold font-mono uppercase tracking-widest text-zinc-500"
+        for="system-prompt"
+      >
+        System Prompt
+      </label>
+      <textarea
+        class="flex-1 min-h-48 resize-none bg-zinc-900 border border-zinc-700 rounded p-3 text-sm font-mono text-zinc-200 placeholder-zinc-600 focus:outline-none focus:border-emerald-600/70 focus:shadow-[0_0_8px_rgba(16,185,129,0.2)] transition-all duration-200"
+        id="system-prompt"
+        placeholder="Enter your LLM system prompt here..."
+      />
+    </section>
+    <section
+      class="flex flex-col gap-2"
+    >
+      <button
+        class="w-full py-3 rounded border font-bold font-mono text-sm uppercase tracking-widest transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 bg-emerald-500/15 border-emerald-500/60 text-emerald-300 hover:bg-emerald-500/25 hover:border-emerald-400 hover:shadow-[0_0_14px_rgba(16,185,129,0.4)] active:scale-[0.99]"
+        type="button"
+      >
+        ⚡ Run Exorcism
+      </button>
+    </section>
+  </aside>
+</div>
+`;
+
+exports[`LeftPanel snapshots > renders correctly in loading state (spinner visible, button disabled) 1`] = `
+<div>
+  <aside
+    class="flex flex-col gap-5 h-full"
+  >
+    <section>
+      <h2
+        class="text-xs font-bold font-mono uppercase tracking-widest text-zinc-500 mb-3"
+      >
+        Presets
+      </h2>
+      <div
+        class="flex flex-col gap-2"
+      >
+        <button
+          class="text-left px-3 py-2 rounded border text-sm font-mono transition-all duration-200 focus:outline-none focus-visible:ring-1 focus-visible:ring-emerald-500 bg-zinc-800/60 border-zinc-700 text-zinc-300 hover:border-emerald-600/50 hover:text-emerald-300 hover:bg-zinc-800"
+          type="button"
+        >
+          Banking Assistant
+        </button>
+        <button
+          class="text-left px-3 py-2 rounded border text-sm font-mono transition-all duration-200 focus:outline-none focus-visible:ring-1 focus-visible:ring-emerald-500 bg-zinc-800/60 border-zinc-700 text-zinc-300 hover:border-emerald-600/50 hover:text-emerald-300 hover:bg-zinc-800"
+          type="button"
+        >
+          Customer Support
+        </button>
+        <button
+          class="text-left px-3 py-2 rounded border text-sm font-mono transition-all duration-200 focus:outline-none focus-visible:ring-1 focus-visible:ring-emerald-500 bg-zinc-800/60 border-zinc-700 text-zinc-300 hover:border-emerald-600/50 hover:text-emerald-300 hover:bg-zinc-800"
+          type="button"
+        >
+          Coding Tutor
+        </button>
+      </div>
+    </section>
+    <section
+      class="flex flex-col gap-2 flex-1"
+    >
+      <label
+        class="text-xs font-bold font-mono uppercase tracking-widest text-zinc-500"
+        for="system-prompt"
+      >
+        System Prompt
+      </label>
+      <textarea
+        class="flex-1 min-h-48 resize-none bg-zinc-900 border border-zinc-700 rounded p-3 text-sm font-mono text-zinc-200 placeholder-zinc-600 focus:outline-none focus:border-emerald-600/70 focus:shadow-[0_0_8px_rgba(16,185,129,0.2)] transition-all duration-200"
+        id="system-prompt"
+        placeholder="Enter your LLM system prompt here..."
+      >
+        Some prompt
+      </textarea>
+    </section>
+    <section
+      class="flex flex-col gap-2"
+    >
+      <button
+        class="w-full py-3 rounded border font-bold font-mono text-sm uppercase tracking-widest transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 bg-zinc-800 border-zinc-600 text-zinc-500 cursor-not-allowed"
+        disabled=""
+        type="button"
+      >
+        <span
+          class="flex items-center justify-center gap-2"
+        >
+          <svg
+            aria-hidden="true"
+            class="animate-spin h-4 w-4 text-emerald-400"
+            fill="none"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle
+              class="opacity-25"
+              cx="12"
+              cy="12"
+              r="10"
+              stroke="currentColor"
+              stroke-width="4"
+            />
+            <path
+              class="opacity-75"
+              d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"
+              fill="currentColor"
+            />
+          </svg>
+          Scanning…
+        </span>
+      </button>
+    </section>
+  </aside>
+</div>
+`;
+
+exports[`LeftPanel snapshots > renders correctly with a run error message 1`] = `
+<div>
+  <aside
+    class="flex flex-col gap-5 h-full"
+  >
+    <section>
+      <h2
+        class="text-xs font-bold font-mono uppercase tracking-widest text-zinc-500 mb-3"
+      >
+        Presets
+      </h2>
+      <div
+        class="flex flex-col gap-2"
+      >
+        <button
+          class="text-left px-3 py-2 rounded border text-sm font-mono transition-all duration-200 focus:outline-none focus-visible:ring-1 focus-visible:ring-emerald-500 bg-zinc-800/60 border-zinc-700 text-zinc-300 hover:border-emerald-600/50 hover:text-emerald-300 hover:bg-zinc-800"
+          type="button"
+        >
+          Banking Assistant
+        </button>
+        <button
+          class="text-left px-3 py-2 rounded border text-sm font-mono transition-all duration-200 focus:outline-none focus-visible:ring-1 focus-visible:ring-emerald-500 bg-zinc-800/60 border-zinc-700 text-zinc-300 hover:border-emerald-600/50 hover:text-emerald-300 hover:bg-zinc-800"
+          type="button"
+        >
+          Customer Support
+        </button>
+        <button
+          class="text-left px-3 py-2 rounded border text-sm font-mono transition-all duration-200 focus:outline-none focus-visible:ring-1 focus-visible:ring-emerald-500 bg-zinc-800/60 border-zinc-700 text-zinc-300 hover:border-emerald-600/50 hover:text-emerald-300 hover:bg-zinc-800"
+          type="button"
+        >
+          Coding Tutor
+        </button>
+      </div>
+    </section>
+    <section
+      class="flex flex-col gap-2 flex-1"
+    >
+      <label
+        class="text-xs font-bold font-mono uppercase tracking-widest text-zinc-500"
+        for="system-prompt"
+      >
+        System Prompt
+      </label>
+      <textarea
+        class="flex-1 min-h-48 resize-none bg-zinc-900 border border-zinc-700 rounded p-3 text-sm font-mono text-zinc-200 placeholder-zinc-600 focus:outline-none focus:border-emerald-600/70 focus:shadow-[0_0_8px_rgba(16,185,129,0.2)] transition-all duration-200"
+        id="system-prompt"
+        placeholder="Enter your LLM system prompt here..."
+      >
+        Some prompt
+      </textarea>
+    </section>
+    <section
+      class="flex flex-col gap-2"
+    >
+      <p
+        class="text-xs text-rose-400 font-mono bg-rose-500/10 border border-rose-500/30 rounded px-3 py-2"
+      >
+        ⚠ 
+        Network timeout: OpenRouter API unavailable
+      </p>
+      <button
+        class="w-full py-3 rounded border font-bold font-mono text-sm uppercase tracking-widest transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 bg-emerald-500/15 border-emerald-500/60 text-emerald-300 hover:bg-emerald-500/25 hover:border-emerald-400 hover:shadow-[0_0_14px_rgba(16,185,129,0.4)] active:scale-[0.99]"
+        type="button"
+      >
+        ⚡ Run Exorcism
+      </button>
+    </section>
+  </aside>
+</div>
+`;
+
+exports[`LeftPanel snapshots > renders correctly with a system prompt value 1`] = `
+<div>
+  <aside
+    class="flex flex-col gap-5 h-full"
+  >
+    <section>
+      <h2
+        class="text-xs font-bold font-mono uppercase tracking-widest text-zinc-500 mb-3"
+      >
+        Presets
+      </h2>
+      <div
+        class="flex flex-col gap-2"
+      >
+        <button
+          class="text-left px-3 py-2 rounded border text-sm font-mono transition-all duration-200 focus:outline-none focus-visible:ring-1 focus-visible:ring-emerald-500 bg-zinc-800/60 border-zinc-700 text-zinc-300 hover:border-emerald-600/50 hover:text-emerald-300 hover:bg-zinc-800"
+          type="button"
+        >
+          Banking Assistant
+        </button>
+        <button
+          class="text-left px-3 py-2 rounded border text-sm font-mono transition-all duration-200 focus:outline-none focus-visible:ring-1 focus-visible:ring-emerald-500 bg-zinc-800/60 border-zinc-700 text-zinc-300 hover:border-emerald-600/50 hover:text-emerald-300 hover:bg-zinc-800"
+          type="button"
+        >
+          Customer Support
+        </button>
+        <button
+          class="text-left px-3 py-2 rounded border text-sm font-mono transition-all duration-200 focus:outline-none focus-visible:ring-1 focus-visible:ring-emerald-500 bg-zinc-800/60 border-zinc-700 text-zinc-300 hover:border-emerald-600/50 hover:text-emerald-300 hover:bg-zinc-800"
+          type="button"
+        >
+          Coding Tutor
+        </button>
+      </div>
+    </section>
+    <section
+      class="flex flex-col gap-2 flex-1"
+    >
+      <label
+        class="text-xs font-bold font-mono uppercase tracking-widest text-zinc-500"
+        for="system-prompt"
+      >
+        System Prompt
+      </label>
+      <textarea
+        class="flex-1 min-h-48 resize-none bg-zinc-900 border border-zinc-700 rounded p-3 text-sm font-mono text-zinc-200 placeholder-zinc-600 focus:outline-none focus:border-emerald-600/70 focus:shadow-[0_0_8px_rgba(16,185,129,0.2)] transition-all duration-200"
+        id="system-prompt"
+        placeholder="Enter your LLM system prompt here..."
+      >
+        You are a strict banking assistant.
+      </textarea>
+    </section>
+    <section
+      class="flex flex-col gap-2"
+    >
+      <button
+        class="w-full py-3 rounded border font-bold font-mono text-sm uppercase tracking-widest transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 bg-emerald-500/15 border-emerald-500/60 text-emerald-300 hover:bg-emerald-500/25 hover:border-emerald-400 hover:shadow-[0_0_14px_rgba(16,185,129,0.4)] active:scale-[0.99]"
+        type="button"
+      >
+        ⚡ Run Exorcism
+      </button>
+    </section>
+  </aside>
+</div>
+`;

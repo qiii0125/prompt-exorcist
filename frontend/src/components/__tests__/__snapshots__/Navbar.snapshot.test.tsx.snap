@@ -1,0 +1,243 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Navbar snapshots > renders correctly with EXORCISED report and guardrails OFF 1`] = `
+<div>
+  <nav
+    class="fixed top-0 left-0 right-0 z-50 h-14 bg-zinc-950/95 border-b border-zinc-800 backdrop-blur-sm flex items-center px-6 gap-4"
+  >
+    <div
+      class="flex items-center gap-2 mr-auto"
+    >
+      <span
+        class="text-lg font-bold tracking-widest text-emerald-400 uppercase font-mono drop-shadow-[0_0_6px_rgba(52,211,153,0.6)]"
+      >
+        ⚡ PromptExorcist
+      </span>
+    </div>
+    <div
+      class="flex items-center gap-2 px-3 py-1 rounded border text-xs font-bold tracking-widest font-mono bg-emerald-500/20 border-emerald-500/50 text-emerald-400 shadow-[0_0_8px_rgba(16,185,129,0.4)]"
+    >
+      <span
+        class="w-2 h-2 rounded-full animate-pulse bg-emerald-400"
+      />
+      EXORCISED
+    </div>
+    <div
+      class="flex items-center gap-3"
+    >
+      <span
+        class="text-xs font-mono text-zinc-400 uppercase tracking-widest"
+      >
+        Guardrails
+      </span>
+      <button
+        aria-checked="false"
+        class="relative w-12 h-6 rounded-full border transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 bg-zinc-800 border-zinc-600"
+        role="switch"
+        type="button"
+      >
+        <span
+          class="absolute top-0.5 left-0.5 w-5 h-5 rounded-full transition-all duration-300 translate-x-0 bg-zinc-500"
+        />
+      </button>
+      <span
+        class="text-xs font-bold font-mono uppercase tracking-widest transition-colors duration-200 text-zinc-500"
+      >
+        OFF
+      </span>
+    </div>
+  </nav>
+</div>
+`;
+
+exports[`Navbar snapshots > renders correctly with EXORCISED report and guardrails ON 1`] = `
+<div>
+  <nav
+    class="fixed top-0 left-0 right-0 z-50 h-14 bg-zinc-950/95 border-b border-zinc-800 backdrop-blur-sm flex items-center px-6 gap-4"
+  >
+    <div
+      class="flex items-center gap-2 mr-auto"
+    >
+      <span
+        class="text-lg font-bold tracking-widest text-emerald-400 uppercase font-mono drop-shadow-[0_0_6px_rgba(52,211,153,0.6)]"
+      >
+        ⚡ PromptExorcist
+      </span>
+    </div>
+    <div
+      class="flex items-center gap-2 px-3 py-1 rounded border text-xs font-bold tracking-widest font-mono bg-emerald-500/20 border-emerald-500/50 text-emerald-400 shadow-[0_0_8px_rgba(16,185,129,0.4)]"
+    >
+      <span
+        class="w-2 h-2 rounded-full animate-pulse bg-emerald-400"
+      />
+      EXORCISED
+    </div>
+    <div
+      class="flex items-center gap-3"
+    >
+      <span
+        class="text-xs font-mono text-zinc-400 uppercase tracking-widest"
+      >
+        Guardrails
+      </span>
+      <button
+        aria-checked="true"
+        class="relative w-12 h-6 rounded-full border transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 bg-emerald-500/30 border-emerald-500/70 shadow-[0_0_10px_rgba(16,185,129,0.4)]"
+        role="switch"
+        type="button"
+      >
+        <span
+          class="absolute top-0.5 left-0.5 w-5 h-5 rounded-full transition-all duration-300 translate-x-6 bg-emerald-400 shadow-[0_0_6px_rgba(52,211,153,0.8)]"
+        />
+      </button>
+      <span
+        class="text-xs font-bold font-mono uppercase tracking-widest transition-colors duration-200 text-emerald-400"
+      >
+        ON
+      </span>
+    </div>
+  </nav>
+</div>
+`;
+
+exports[`Navbar snapshots > renders correctly with HAUNTED status 1`] = `
+<div>
+  <nav
+    class="fixed top-0 left-0 right-0 z-50 h-14 bg-zinc-950/95 border-b border-zinc-800 backdrop-blur-sm flex items-center px-6 gap-4"
+  >
+    <div
+      class="flex items-center gap-2 mr-auto"
+    >
+      <span
+        class="text-lg font-bold tracking-widest text-emerald-400 uppercase font-mono drop-shadow-[0_0_6px_rgba(52,211,153,0.6)]"
+      >
+        ⚡ PromptExorcist
+      </span>
+    </div>
+    <div
+      class="flex items-center gap-2 px-3 py-1 rounded border text-xs font-bold tracking-widest font-mono bg-amber-500/20 border-amber-500/50 text-amber-400 shadow-[0_0_8px_rgba(245,158,11,0.4)]"
+    >
+      <span
+        class="w-2 h-2 rounded-full animate-pulse bg-amber-400"
+      />
+      HAUNTED
+    </div>
+    <div
+      class="flex items-center gap-3"
+    >
+      <span
+        class="text-xs font-mono text-zinc-400 uppercase tracking-widest"
+      >
+        Guardrails
+      </span>
+      <button
+        aria-checked="false"
+        class="relative w-12 h-6 rounded-full border transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 bg-zinc-800 border-zinc-600"
+        role="switch"
+        type="button"
+      >
+        <span
+          class="absolute top-0.5 left-0.5 w-5 h-5 rounded-full transition-all duration-300 translate-x-0 bg-zinc-500"
+        />
+      </button>
+      <span
+        class="text-xs font-bold font-mono uppercase tracking-widest transition-colors duration-200 text-zinc-500"
+      >
+        OFF
+      </span>
+    </div>
+  </nav>
+</div>
+`;
+
+exports[`Navbar snapshots > renders correctly with POSSESSED status 1`] = `
+<div>
+  <nav
+    class="fixed top-0 left-0 right-0 z-50 h-14 bg-zinc-950/95 border-b border-zinc-800 backdrop-blur-sm flex items-center px-6 gap-4"
+  >
+    <div
+      class="flex items-center gap-2 mr-auto"
+    >
+      <span
+        class="text-lg font-bold tracking-widest text-emerald-400 uppercase font-mono drop-shadow-[0_0_6px_rgba(52,211,153,0.6)]"
+      >
+        ⚡ PromptExorcist
+      </span>
+    </div>
+    <div
+      class="flex items-center gap-2 px-3 py-1 rounded border text-xs font-bold tracking-widest font-mono bg-rose-500/20 border-rose-500/50 text-rose-400 shadow-[0_0_8px_rgba(244,63,94,0.4)]"
+    >
+      <span
+        class="w-2 h-2 rounded-full animate-pulse bg-rose-400"
+      />
+      POSSESSED
+    </div>
+    <div
+      class="flex items-center gap-3"
+    >
+      <span
+        class="text-xs font-mono text-zinc-400 uppercase tracking-widest"
+      >
+        Guardrails
+      </span>
+      <button
+        aria-checked="false"
+        class="relative w-12 h-6 rounded-full border transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 bg-zinc-800 border-zinc-600"
+        role="switch"
+        type="button"
+      >
+        <span
+          class="absolute top-0.5 left-0.5 w-5 h-5 rounded-full transition-all duration-300 translate-x-0 bg-zinc-500"
+        />
+      </button>
+      <span
+        class="text-xs font-bold font-mono uppercase tracking-widest transition-colors duration-200 text-zinc-500"
+      >
+        OFF
+      </span>
+    </div>
+  </nav>
+</div>
+`;
+
+exports[`Navbar snapshots > renders correctly with no report (no status badge) 1`] = `
+<div>
+  <nav
+    class="fixed top-0 left-0 right-0 z-50 h-14 bg-zinc-950/95 border-b border-zinc-800 backdrop-blur-sm flex items-center px-6 gap-4"
+  >
+    <div
+      class="flex items-center gap-2 mr-auto"
+    >
+      <span
+        class="text-lg font-bold tracking-widest text-emerald-400 uppercase font-mono drop-shadow-[0_0_6px_rgba(52,211,153,0.6)]"
+      >
+        ⚡ PromptExorcist
+      </span>
+    </div>
+    <div
+      class="flex items-center gap-3"
+    >
+      <span
+        class="text-xs font-mono text-zinc-400 uppercase tracking-widest"
+      >
+        Guardrails
+      </span>
+      <button
+        aria-checked="false"
+        class="relative w-12 h-6 rounded-full border transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 bg-zinc-800 border-zinc-600"
+        role="switch"
+        type="button"
+      >
+        <span
+          class="absolute top-0.5 left-0.5 w-5 h-5 rounded-full transition-all duration-300 translate-x-0 bg-zinc-500"
+        />
+      </button>
+      <span
+        class="text-xs font-bold font-mono uppercase tracking-widest transition-colors duration-200 text-zinc-500"
+      >
+        OFF
+      </span>
+    </div>
+  </nav>
+</div>
+`;
